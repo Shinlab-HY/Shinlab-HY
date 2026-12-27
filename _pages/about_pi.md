@@ -1,5 +1,5 @@
 <p><strong>Sanghee Shin, Ph.D.</strong></p>
-      <p>Assistant Professor</p>
+<p>Assistant Professor</p>
       
 <style>
   div.post article div.profile img {
