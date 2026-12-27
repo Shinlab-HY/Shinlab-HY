@@ -3,8 +3,8 @@
 
 <style>
   div.post article div.profile img {
-    width: 80px !important;
-    max-width: 80px !important;
+    width: 120px !important;
+    max-width: 120px !important;
     height: auto !important;
   }
 
