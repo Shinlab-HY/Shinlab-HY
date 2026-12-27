@@ -12,7 +12,7 @@ toc:
     <h2 style="margin-top: 0;">Sanghee Shin, Ph.D.</h2>
     <p>
       <strong>Department of Life Science, Hanyang University</strong><br>
-      <em>Assistant professor</em>
+      <em>Assistant Professor</em>
     </p>
     <ul style="padding-left: 1.2rem; margin-bottom: 0;">
       <li><strong>Email:</strong> <a href="mailto:Sanghee_shin@dfci.harvard.edu">Sanghee_shin@dfci.harvard.edu</a></li>
@@ -21,8 +21,13 @@ toc:
     </ul>
   </div>
 
-  <div style="flex: 0 0 180px; text-align: right;">
+  <div style="flex: 0 0 180px; text-align: center;">
     <img src="/assets/img/prof_pic.jpg" alt="Sanghee Shin, Ph.D." style="width: 180px; border-radius: 6px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+    <div class="social" style="margin-top: 0.75rem; font-size: 1.5rem;">
+      <div class="contact-icons">
+        {% include social.liquid %}
+      </div>
+    </div>
   </div>
 </div>
 
