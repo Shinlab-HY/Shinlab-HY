@@ -35,24 +35,31 @@ profiles:
 ---
 
 <style>
-  .profile img[src*="prof_pic"],
-  .profile img[src*="logo.jpeg"] {
+  /* 1. 모든 프로필 이미지 크기 80px로 강제 고정 */
+  .post article .profile img {
     width: 80px !important;
     max-width: 80px !important;
+    min-width: 80px !important;
     height: auto !important;
   }
 
-  /* 맨 마지막 항목(Join the Lab)을 아래 정중앙으로 배치 */
-  .post article .profile:last-of-type {
-    float: none;
-    margin: 2.5rem auto 0 auto;
-    text-align: center;
-    display: block;
-    width: 100%;
-    max-width: 320px;
+  /* 2. 이미지 컨테이너(float 영역) 자체의 너비도 줄여 글자와의 간격 맞춤 */
+  .post article .profile {
+    width: auto !important;
   }
+
+  /* 3. 맨 마지막 항목(Join the Lab)을 아래 정중앙으로 배치 */
+  .post article .profile:last-of-type {
+    float: none !important;
+    margin: 2.5rem auto 0 auto !important;
+    text-align: center !important;
+    display: block !important;
+    width: 100% !important;
+    max-width: 320px !important;
+  }
+
   .post article .profile:last-of-type img {
-    margin: 0 auto;
-    display: block;
+    margin: 0 auto !important;
+    display: block !important;
   }
 </style>
