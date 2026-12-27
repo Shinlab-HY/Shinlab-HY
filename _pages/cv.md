@@ -7,6 +7,9 @@ nav_order: 1
 toc:
   sidebar: left
 ---
+<div style="float: right; margin: 0 0 1rem 1.5rem; text-align: center;">
+  <img src="/assets/img/prof_pic.jpg" alt="Sanghee Shin, Ph.D." style="width: 180px; border-radius: 6px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+</div>
 
 ## Sanghee Shin, Ph.D. 
 **Assistant professor**
