@@ -50,7 +50,6 @@ nav_order: 1
 ### Education
 - **Ph.D. Seoul National University, Republic of Korea**
   (2014.09 – 2021.02)  
-  *Advisors: Jong-Seo Kim & V. Narry Kim*
 - **Bachelor of Medical Science.  Australian National University, Australia**
   (2009 – 2012)  
  
