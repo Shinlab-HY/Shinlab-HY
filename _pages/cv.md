@@ -28,11 +28,12 @@ toc:
 ---
 
 ### Education
-- **Ph.D. in Proteomics / Biological Science** (09/2014 – 02/2021)  
-  Seoul National University, Republic of Korea  
+- **Ph.D. Seoul National University, Republic of Korea**
+  (09/2014 – 02/2021)  
   *Advisors: Jong-Seo Kim & V. Narry Kim*
-- **B.S. in Medical Science** (03/2009 – 07/2012)  
-  Australian National University, Australia
+- **Bacholor of Medical Science.  Australian National University, Australia**
+  (03/2009 – 07/2012)  
+ 
 
 
 
