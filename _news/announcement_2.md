@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Our new manuscripts **MitoAtlas** (*bioRxiv*, under revision at *Cell*) and **Redox activation of ATG5** (*bioRxiv*, under revision at *Science*) are now available online
+Our new manuscripts **MitoAtlas** (*bioRxiv*, under revision at *Cell*) and **Redox activation of ATG5 licenses autophagy upon nutrient restriction** (*bioRxiv*, under revision at *Science*) are now available online
