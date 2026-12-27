@@ -12,7 +12,7 @@ toc:
     <h2 style="margin-top: 0;">Sanghee Shin, Ph.D.</h2>
     <p>
       <strong>Department of Life Science, Hanyang University</strong><br>
-      <em>Metabolite Signaling &amp; Proteomics Lab</em>
+      <em>Assistant professor</em>
     </p>
     <ul style="padding-left: 1.2rem; margin-bottom: 0;">
       <li><strong>Email:</strong> <a href="mailto:Sanghee_shin@dfci.harvard.edu">Sanghee_shin@dfci.harvard.edu</a></li>
@@ -25,14 +25,6 @@ toc:
     <img src="/assets/img/prof_pic.jpg" alt="Sanghee Shin, Ph.D." style="width: 180px; border-radius: 6px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
   </div>
 </div>
-
----
-## Sanghee Shin, Ph.D. 
-**Assistant professor**
-**Department of Life Science, Hanyang University** ·  
-- **Email:** [Sanghee_shin@dfci.harvard.edu](mailto:Sanghee_shin@dfci.harvard.edu)
-- **ORCID:** [0000-0002-8786-6995](https://orcid.org/0000-0002-8786-6995)
-- **Scopus ID:** 57193607503
 
 ---
 
