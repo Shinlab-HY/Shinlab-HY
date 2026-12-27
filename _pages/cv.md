@@ -4,8 +4,8 @@ permalink: /cv/
 title: about PI
 nav: true
 nav_order: 1
-toc:
-  sidebar: left
+#toc:
+#  sidebar: left
 ---
 <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 2rem; flex-wrap: wrap;">
   <div style="flex: 1; min-width: 260px;">
