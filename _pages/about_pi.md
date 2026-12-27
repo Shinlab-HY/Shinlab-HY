@@ -1,5 +1,6 @@
 **Sanghee Shin, Ph.D.** 
-
+    more_info: >
+      <p>Assistant Professor</p>
 
 <style>
   div.post article div.profile img {
