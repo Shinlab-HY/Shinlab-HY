@@ -13,11 +13,8 @@ profiles:
     image_circular: false
     more_info: >
       <p><strong>Sanghee Shin, Ph.D.</strong></p>
-      <p>Assistant Professor (Incoming)</p>
-      <p>Department of Life Science</p>
-      <p>Hanyang University, Seoul</p>
-      <p><a href="mailto:Sanghee_shin@dfci.harvard.edu">Sanghee_shin@dfci.harvard.edu</a></p>
-
+      <p>Assistant Professor</p>
+     
   - align: left
     image: logo.jpeg
     content: you_are_next.md
@@ -40,8 +37,9 @@ profiles:
 <style>
   .profile img[src*="prof_pic"],
   .profile img[src*="logo.jpeg"] {
-    max-width: 160px;
-    height: auto;
+    width: 80px !important;
+    max-width: 80px !important;
+    height: auto !important;
   }
 
   /* 맨 마지막 항목(Join the Lab)을 아래 정중앙으로 배치 */
