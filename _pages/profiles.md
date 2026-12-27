@@ -6,18 +6,6 @@ description: Members of the Shin Lab at Hanyang University.
 nav: true
 nav_order: 3
 
-<style>
-  .profile img[src*="prof_pic"] {
-    max-width: 160px;
-    height: auto;
-  }
-  .profile img[src*="pic.jpg"],
-  .profile img[src*="next.jpg"] {
-    max-width: 160px;
-    height: auto;
-  }
-</style>
-
 profiles:
   - align: right
     image: prof_pic.jpg
@@ -44,9 +32,16 @@ profiles:
     content: you_are_next.md
     image_circular: false
     more_info: >
-
-
       <p><strong>You're Next!</strong></p>
       <p>Reserved for Our Next Member</p>
       <p><a href="mailto:Sanghee_shin@dfci.harvard.edu">Join Us</a></p>
 ---
+
+<style>
+  .profile img[src*="prof_pic"],
+  .profile img[src*="pic.jpg"],
+  .profile img[src*="next.jpg"] {
+    max-width: 160px;
+    height: auto;
+  }
+</style>
