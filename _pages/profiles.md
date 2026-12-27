@@ -34,9 +34,9 @@ profiles:
 
 <style>
   .post article .profile img {
-    width: 80px !important;
-    max-width: 80px !important;
-    min-width: 80px !important;
+    width: 120px !important;
+    max-width: 120px !important;
+    min-width: 120px !important;
     height: auto !important;
   }
 
