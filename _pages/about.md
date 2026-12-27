@@ -6,12 +6,9 @@ subtitle: <a href="https://biosci.hanyang.ac.kr/" target="_blank">Department of 
 
 profile:
   align: right
-  image: prof_pic.jpg
+  image: logo.jpeg
   image_circular: false # 원형으로 바꾸려면 true
-  more_info: >
-    <p>Assistant Professor</p>
-    <p>Hanyang University, Seoul</p>
-    <p>Sanghee_shin@dfci.harvard.edu</p>
+
 
 selected_papers: true # _bibliography/papers.bib에서 selected={true}인 논문만 메인에 표시
 social: true # 페이지 하단에 이메일, ORCID, GitHub 등 아이콘 표시
