@@ -18,18 +18,13 @@ profiles:
     content: you_are_next.md
     image_circular: false
     more_info: >
-      <p><strong>You're Next!</strong></p>
+      <p><strong>You're Next!</strong></p><br>
       <p>Reserved for Our Next Member</p>
       <p><a href="mailto:Sanghee_shin@dfci.harvard.edu">Join Us</a></p>
 
   - align: right
-    image: logo.jpeg
     content: join_the_lab.md
-    image_circular: false
-    more_info: >
-      <p><strong>Future Grad Student / Postdoc</strong></p>
-      <p>You can be here!</p>
-      <p><a href="mailto:Sanghee_shin@dfci.harvard.edu">Contact PI</a></p>
+   
 ---
 
 <style>
