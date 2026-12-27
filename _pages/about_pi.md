@@ -1,0 +1,1 @@
+**Sanghee Shin, Ph.D.** is a dual-trained mass spectrometrist and molecular biologist specializing. He completed his Ph.D. at Seoul National University (Jong-Seo Kim & V. Narry Kim) and postdoctoral training at Harvard Medical School / Dana-Farber Cancer Institute (Edward T. Chouchani).
