@@ -11,9 +11,7 @@ profiles:
     image: prof_pic.jpg
     content: about_pi.md
     image_circular: false
-    more_info: >
-      <p><strong>Sanghee Shin, Ph.D.</strong></p>
-      <p>Assistant Professor</p>
+
      
   - align: left
     image: logo.jpeg
