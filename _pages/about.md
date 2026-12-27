@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href="[https://biosci.hanyang.ac.kr/](https://lifescience.hanyang.ac.kr/home)" target="_blank">Department of Life Science</a>, Hanyang University 
+subtitle: <a href="https://lifescience.hanyang.ac.kr/home" target="_blank">Department of Life Science</a>, Hanyang University
 
 profile:
   align: right
